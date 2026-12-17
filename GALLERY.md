@@ -2,6 +2,10 @@
 
 [返回首页 · Home](README.md)　·　[下载组合包 · ZIP](https://github.com/a1049679669-byte/qingyan-cc0/releases/download/v1.1.0/Qingyan-CC0-v1.1-sets.zip)　·　[查阅技术清单 · CSV](sets.csv)
 
+**组合和单品是同一套素材。** 单品包把物件逐件分开，组合包把这些物件摆成房间、街景或陈列。168 是组合文件数，不是新增的 168 个独立模型。部分组合保留了物件的早期版本，细节可能与当前单品略有差异。
+
+**Both packs use the same assets.** The individual packs provide separate objects. The sets arrange those objects into rooms, streets and displays. The 168 sets are arrangements, not 168 additional unique models. Some sets retain earlier revisions of the props.
+
 每页 12 组。点击图版放大，按图下的编号从组合包中打开对应的 `.blend` 文件。比如，晚晴客厅是 `models/QYS_011.blend`。同名场景按编号区分。
 
 Each sheet contains 12 sets. Click a sheet to enlarge it. Match its IDs to the files in the extracted ZIP. For instance, open `models/QYS_011.blend` for the living room.
